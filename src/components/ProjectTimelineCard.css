@@ -1,0 +1,33 @@
+.image {
+  width: 100%;
+  max-width: 400px;
+  border-radius: 12px;
+  box-shadow: 0 0 10px rgba(255, 255, 255, 0.05);
+  transition: transform 0.3s ease;
+}
+
+.image:hover {
+  transform: scale(1.02);
+}
+
+.square {
+  width: 10px;
+  height: 10px;
+  background-color: #ff3c3c;
+  margin-right: 8px;
+  border-radius: 2px;
+  box-shadow: 0 0 5px rgba(255, 60, 60, 0.4);
+}
+
+.visit {
+  text-decoration: none;
+  font-family: 'Roboto', sans-serif;
+  font-size: 0.95rem;
+  font-weight: 500;
+  color: #ffffff;
+  transition: color 0.3s ease;
+}
+
+.visit:hover {
+  color: #ff3c3c;
+}

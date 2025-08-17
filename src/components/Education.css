@@ -1,0 +1,58 @@
+.education-section {
+  padding: 4rem 2rem;
+  background-color: #000;
+  color: #fff;
+  padding: 64px;
+}
+
+.section-title {
+  font-size: 2rem;
+  font-weight: bold;
+  margin-bottom: 2rem;
+}
+
+.education-grid {
+  display: grid;
+  grid-template-columns: repeat(2, 1fr);
+  grid-auto-rows: auto;
+  gap: 2rem;
+}
+
+/* Responsive fallback for small screens */
+@media (max-width: 768px) {
+  .education-grid {
+    grid-template-columns: 1fr;
+  }
+}
+
+.education-card {
+  background-color: #141414;
+  padding: 2rem;
+  border-radius: 1rem;
+  border: 2px solid transparent;
+  transition: all 0.3s ease-in-out;
+}
+
+.education-card:hover {
+  border-color: #ff3c3c;
+  box-shadow: 0 0 15px rgba(255, 60, 60, 0.5);
+  transform: scale(1.03);
+}
+
+.education-card h3 {
+  font-size: 1.2rem;
+  margin-bottom: 0.5rem;
+}
+
+.education-card strong {
+  font-weight: bold;
+  color: #fff;
+  display: block;
+  margin-bottom: 1rem;
+}
+
+.education-card p {
+  color: #c4c4c4;
+  line-height: 1.6;
+  font-size: 0.95rem;
+}

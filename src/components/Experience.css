@@ -1,0 +1,101 @@
+.experience-section {
+  background-color: #000;
+  color: white;
+  padding: 4rem 2rem;
+  display: flex;
+  justify-content: center;
+}
+
+.experience-content {
+  display: flex;
+  max-width: 1200px;
+  width: 100%;
+  gap: 2rem;
+  flex-wrap: wrap;
+}
+
+.experience-image {
+  flex: 1;
+  min-width: 300px;
+}
+
+.experience-image img {
+  width: 100%;
+  border-radius: 1rem;
+  object-fit: cover;
+}
+
+.experience-text {
+  flex: 2;
+  min-width: 300px;
+}
+
+.section-title {
+  font-size: 2rem;
+  font-weight: bold;
+  margin-bottom: 1rem;
+}
+
+.divider {
+  margin-left: 1rem;
+  font-size: 1.5rem;
+}
+
+.experience-cards {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  gap: 1.5rem;
+}
+
+.experience-item:hover{
+    border-color: #ff3c3c;
+  box-shadow: 0 0 15px rgba(255, 60, 60, 0.5);
+  transform: scale(1.03);
+}
+
+.experience-item {
+  background-color: #121212;
+  border-radius: 1rem;
+  padding: 1.5rem;
+  border: 1px solid #2a2a2a;
+}
+
+.experience-tag {
+  color: #ff4040;
+  font-weight: bold;
+  margin-bottom: 0.25rem;
+}
+
+.company {
+  font-size: 1.4rem;
+  font-weight: bold;
+  margin-bottom: 0.3rem;
+}
+
+.role {
+  font-size: 1.1rem;
+  font-weight: 500;
+  margin-bottom: 0.3rem;
+}
+
+.meta {
+  font-size: 0.9rem;
+  color: #aaa;
+  margin-bottom: 0.8rem;
+}
+
+.description {
+  font-size: 0.95rem;
+  line-height: 1.6;
+  list-style-type: disc;
+  padding-left: 1rem;
+}
+
+@media screen and (max-width: 900px) {
+  .experience-cards {
+    grid-template-columns: 1fr;
+  }
+}
+.experience-image{
+    height: 100%;
+}

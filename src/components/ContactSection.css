@@ -1,0 +1,114 @@
+.contact-section {
+  background-color: #111;
+  padding: 4rem 2rem;
+  color: #fff;
+}
+
+.contact-container {
+  display: flex;
+  flex-wrap: wrap;
+  justify-content: space-between;
+  gap: 2rem;
+  max-width: 1200px;
+  margin: auto;
+}
+
+.connect-box, .links-box, .details-box {
+  flex: 1 1 300px;
+}
+
+.hello-text {
+  color: #ff3c3c;
+  font-weight: bold;
+  margin-bottom: 0.5rem;
+}
+
+.connect-title {
+  font-size: 2.5rem;
+  font-weight: bold;
+  margin: 0;
+}
+
+.connect-subtitle {
+  font-size: 1.5rem;
+  font-weight: 300;
+  margin-bottom: 1rem;
+}
+
+.connect-message {
+  font-size: 1rem;
+  color: #ccc;
+  margin-bottom: 1.5rem;
+}
+
+.resume-button {
+  display: inline-block;
+  padding: 0.75rem 1.5rem;
+  background-color: #2e2e2e;
+  color: #fff;
+  border-radius: 8px;
+  text-decoration: none;
+  font-weight: bold;
+  transition: all 0.3s ease;
+}
+
+.resume-button:hover {
+  background-color: #ff3c3c;
+}
+
+.section-heading {
+  font-size: 1.3rem;
+  font-weight: bold;
+  margin-bottom: 1rem;
+}
+
+.quick-links {
+  list-style: none;
+  padding: 0;
+  margin: 0 0 1rem;
+}
+
+.quick-links li {
+  margin-bottom: 0.5rem;
+  color: #ccc;
+}
+
+.email-label {
+  font-weight: bold;
+  margin-top: 1rem;
+}
+
+.email-text {
+  font-size: 1rem;
+  color: #ccc;
+}
+
+.icon {
+  margin-right: 0.5rem;
+}
+
+.details-box p {
+  margin: 0.5rem 0;
+  display: flex;
+  align-items: center;
+  color: #ccc;
+}
+
+.social-icons {
+  margin-top: 1rem;
+  display: flex;
+  gap: 1rem;
+}
+
+.social-icons a {
+  color: #fff;
+  font-size: 1.2rem;
+  background-color: #2e2e2e;
+  padding: 0.5rem;
+  border-radius: 50%;
+  transition: background 0.3s;
+}
+
+.social-icons a:hover {
+  background-color: #ff3c3c;
+}

@@ -52,7 +52,7 @@ const certificates = [
 
 const CertificatesSection = () => {
   return (
-    <section className="certificates-section">
+    <section id="certificates" className="certificates-section">
       <p className="certificates-subtitle">CERTIFICATIONS</p>
       <h2 className="certificates-heading">Showcasing My Achievements</h2>
       <p className="certificates-description">

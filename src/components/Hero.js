@@ -31,19 +31,19 @@ const Hero = () => {
         </p>
         <h5>Find me on</h5>
         <div className="social-icons">
-          <a href="https://github.com/yourusername" target="_blank" rel="noopener noreferrer">
+          <a href="https://github.com/monika2402" target="_blank" rel="noopener noreferrer">
             <FaGithub />
           </a>
-          <a href="https://www.linkedin.com/in/yourprofile" target="_blank" rel="noopener noreferrer">
+          <a href="https://www.linkedin.com/in/monikajeeru/" target="_blank" rel="noopener noreferrer">
             <FaLinkedin />
           </a>
-          <a href="https://leetcode.com/yourusername" target="_blank" rel="noopener noreferrer">
+          <a href="https://leetcode.com/u/monika_2402/" target="_blank" rel="noopener noreferrer">
             <SiLeetcode />
           </a>
-          <a href="https://www.codechef.com/users/yourusername" target="_blank" rel="noopener noreferrer">
+          <a href="https://www.codechef.com/users/monika_2402" target="_blank" rel="noopener noreferrer">
             <SiCodechef />
           </a>
-          <a href="https://www.instagram.com/yourusername" target="_blank" rel="noopener noreferrer">
+          <a href="https://www.instagram.com/monika_2_4_0_2/" target="_blank" rel="noopener noreferrer">
             <FaInstagram />
           </a>
         </div>
